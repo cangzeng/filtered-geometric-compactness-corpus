@@ -1,0 +1,9 @@
+sha256  file
+9f4ee18b6612124441144c46844db0476be21b19f6e8f761abd9030cb272ff16  attachments/Filtered Geometric Compactness A; Finite Length Forces the Vanishing of the lim1 of Mittag-Leffler --- Exact Characterisation of the Depth-Quotient Structure.pdf
+19515165f57de78b4a676dd165840c84a277797841d7f5129db72f0337dd29d9  attachments/Filtered Geometric Compactness B2; Derived Limits of Rank-One and Diagonal Systems --- Module Structure and the Integer Offset.pdf
+1b3c1463ba818a51329580bc3455946cc03ecf963e5ea49617aee1e6e6221007  attachments/Filtered Geometric Compactness B3; Decidability of the Mittag---Leffler Condition --- Three-Tier Criteria, Completeness of the Classification, and the Arithmetic Boundary.pdf
+70ffd92b4567216584fa0d6b80b8425d507aabd19f346e413493cdee389c9659  attachments/Filtered Geometric Compactness B; Failure of the Vanishing of the Derived Limit lim1 over Integer Coefficients --- Circle Towers, Degree Arithmetic and the Exact Window.pdf
+8d79e71b544d25f6185d5949f011e48be19488a6c140c556a4e7c14448ed2bd7  attachments/Filtered Geometric Compactness C; Tame Geometry, Homological Finite Generation and the Dichotomy for lim1 --- Exact Boundaries under Field and Integer Coefficients.pdf
+0238469204df0be3a0a92ac0e9e6eab9bde1bcda83b6cd03262b658fe6ae94e6  attachments/Filtered Geometric Compactness D2; Derived Limits of Geometric Approximation Towers --- the Vanishing Criterion and the Closing of Three Channels.pdf
+835fc1870fe27730069b9e1617dde60a0dfd18a26c01dc04d1f40635a72bd92b  attachments/Filtered Geometric Compactness D; The Vanishing Boundary for Torsion Growth and the Free-Torsion Decomposition of Mixed Towers.pdf
+c0144fe3b441d68afb4f19c0b318f2f21470560292d351761325e7fe90dc47d2  attachments/Filtered Geometric Compactness E, Final Volume The Completion Cokernel Paradigm and the Reduction of Effective Betti Bounds.pdf
