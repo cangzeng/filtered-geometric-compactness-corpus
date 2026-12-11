@@ -1,0 +1,103 @@
+{
+  "schema": "public-anchor/doi/1",
+  "series": "Filtered Geometric Compactness",
+  "verified_on": "2026-12-11",
+  "verification_note": "Eight English typeset PDFs are vendored under attachments/. Each local PDF matches its Zenodo published attachment by byte size and md5; attachment sha256 is recorded here and in MANIFEST.txt.",
+  "volumes": {
+    "A": {
+      "record": 24615681,
+      "doi": "10.5281/zenodo.24615681",
+      "published": "2026-11-28",
+      "title": "Filtered Geometric Compactness A: Finite Length Forces the Vanishing of the lim1 of Mittag–Leffler — Exact Characterisation of the Depth–Quotient Structure",
+      "attachment_sha256": "9f4ee18b6612124441144c46844db0476be21b19f6e8f761abd9030cb272ff16",
+      "attachment_file": "attachments/Filtered Geometric Compactness A; Finite Length Forces the Vanishing of the lim1 of Mittag-Leffler --- Exact Characterisation of the Depth-Quotient Structure.pdf"
+    },
+    "B": {
+      "record": 24615761,
+      "doi": "10.5281/zenodo.24615761",
+      "published": "2026-11-28",
+      "title": "Filtered Geometric Compactness B: Failure of the Vanishing of the Derived Limit lim1 over Integer Coefficients — Circle Towers, Degree Arithmetic and the Exact Window",
+      "attachment_sha256": "70ffd92b4567216584fa0d6b80b8425d507aabd19f346e413493cdee389c9659",
+      "attachment_file": "attachments/Filtered Geometric Compactness B; Failure of the Vanishing of the Derived Limit lim1 over Integer Coefficients --- Circle Towers, Degree Arithmetic and the Exact Window.pdf"
+    },
+    "B2": {
+      "record": 25076988,
+      "doi": "10.5281/zenodo.25076988",
+      "published": "2026-12-10",
+      "title": "Filtered Geometric Compactness B2; Derived Limits of Rank-One and Diagonal Systems — Module Structure and the Integer Offset",
+      "attachment_sha256": "19515165f57de78b4a676dd165840c84a277797841d7f5129db72f0337dd29d9",
+      "attachment_file": "attachments/Filtered Geometric Compactness B2; Derived Limits of Rank-One and Diagonal Systems --- Module Structure and the Integer Offset.pdf"
+    },
+    "B3": {
+      "record": 25077078,
+      "doi": "10.5281/zenodo.25077078",
+      "published": "2026-12-10",
+      "title": "Filtered Geometric Compactness B3; Decidability of the Mittag—Leffler Condition — Three-Tier Criteria, Completeness of the Classification, and the Arithmetic Boundary",
+      "attachment_sha256": "1b3c1463ba818a51329580bc3455946cc03ecf963e5ea49617aee1e6e6221007",
+      "attachment_file": "attachments/Filtered Geometric Compactness B3; Decidability of the Mittag---Leffler Condition --- Three-Tier Criteria, Completeness of the Classification, and the Arithmetic Boundary.pdf"
+    },
+    "C": {
+      "record": 24615907,
+      "doi": "10.5281/zenodo.24615907",
+      "published": "2026-11-28",
+      "title": "Filtered Geometric Compactness C: Tame Geometry, Homological Finite Generation and the Dichotomy for lim1 — Exact Boundaries under Field and Integer Coefficients",
+      "attachment_sha256": "8d79e71b544d25f6185d5949f011e48be19488a6c140c556a4e7c14448ed2bd7",
+      "attachment_file": "attachments/Filtered Geometric Compactness C; Tame Geometry, Homological Finite Generation and the Dichotomy for lim1 --- Exact Boundaries under Field and Integer Coefficients.pdf"
+    },
+    "D": {
+      "record": 24616096,
+      "doi": "10.5281/zenodo.24616096",
+      "published": "2026-11-28",
+      "title": "Filtered Geometric Compactness D: The Vanishing Boundary for Torsion Growth and the Free–Torsion Decomposition of Mixed Towers",
+      "attachment_sha256": "835fc1870fe27730069b9e1617dde60a0dfd18a26c01dc04d1f40635a72bd92b",
+      "attachment_file": "attachments/Filtered Geometric Compactness D; The Vanishing Boundary for Torsion Growth and the Free-Torsion Decomposition of Mixed Towers.pdf"
+    },
+    "D2": {
+      "record": 25077172,
+      "doi": "10.5281/zenodo.25077172",
+      "published": "2026-12-10",
+      "title": "Filtered Geometric Compactness D2; Derived Limits of Geometric Approximation Towers — the Vanishing Criterion and the Closing of Three Channels",
+      "attachment_sha256": "0238469204df0be3a0a92ac0e9e6eab9bde1bcda83b6cd03262b658fe6ae94e6",
+      "attachment_file": "attachments/Filtered Geometric Compactness D2; Derived Limits of Geometric Approximation Towers --- the Vanishing Criterion and the Closing of Three Channels.pdf"
+    },
+    "E": {
+      "record": 24616704,
+      "doi": "10.5281/zenodo.24616704",
+      "published": "2026-11-28",
+      "title": "Filtered Geometric Compactness E, Final Volume: The Completion Cokernel Paradigm and the Reduction of Effective Betti Bounds",
+      "attachment_sha256": "c0144fe3b441d68afb4f19c0b318f2f21470560292d351761325e7fe90dc47d2",
+      "attachment_file": "attachments/Filtered Geometric Compactness E, Final Volume The Completion Cokernel Paradigm and the Reduction of Effective Betti Bounds.pdf"
+    }
+  },
+  "draft_hash_mirror": {
+    "note": "Retained sha256 of the earlier Chinese working drafts, kept only as hash anchors for rows filed before the English typeset PDFs were vendored. The vendored attachments are the English PDFs above; the Chinese drafts are not stored here.",
+    "entries": [
+      {
+        "draft_file": "B2         秩一与对角逆系统的导出极限.md",
+        "sha256": "a404d667777f8d59f8d8a2add4847d0a0df86fd88d5e9342795c94b3ab8f2e0a",
+        "bytes": 13975,
+        "superseded_by": "B2"
+      },
+      {
+        "draft_file": "B3     Mittag-Leffler条件的可判定性.md",
+        "sha256": "e68ee88e8cafc2c403b50a6b3cc02f971308fdf1d9228a9a4b5277c05e6eef0e",
+        "bytes": 11346,
+        "superseded_by": "B3"
+      },
+      {
+        "draft_file": "D2   几何逼近塔的导出极限.md",
+        "sha256": "0256a7935b0ca3ed8cfa9265920548242177da85e20b47f5faecb62abbbe05ba",
+        "bytes": 11376,
+        "superseded_by": "D2"
+      }
+    ]
+  },
+  "row_volume_attribution": {
+    "rule": "attribute a row to a volume only when the published abstract states the same question; otherwise leave it to the series and record it as unresolved",
+    "ROW-2026-0166": "unresolved: torsion–lim1 coexistence; draft hash 0256a793 (D2 mirror)",
+    "ROW-2026-0167": "unresolved: inclusion-type sampling determinant; draft hash 0256a793 (D2 mirror); mined locator D2:Prob-det",
+    "ROW-2026-0168": "unresolved: variable non-diagonal complete invariant; draft hash a404d667 (B2 mirror); mined locator D:Residual-Question-2 / B:Programme-7.6",
+    "ROW-2026-0169": "unresolved: high-rank non-full ML decidability; draft hash e68ee88e (B3 mirror); mined locator B3:Prob-uncovered",
+    "ROW-2026-0170": "vol E abstract asks \"whether the Betti function bq(N) of an o-minimal definable family admits a uniform effective bound\"; mined locator E:Open-Ledger-2 / C:Registration-8.5"
+  }
+}
