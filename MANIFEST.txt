@@ -7,3 +7,11 @@ sha256  file
 0238469204df0be3a0a92ac0e9e6eab9bde1bcda83b6cd03262b658fe6ae94e6  attachments/Filtered Geometric Compactness D2; Derived Limits of Geometric Approximation Towers --- the Vanishing Criterion and the Closing of Three Channels.pdf
 835fc1870fe27730069b9e1617dde60a0dfd18a26c01dc04d1f40635a72bd92b  attachments/Filtered Geometric Compactness D; The Vanishing Boundary for Torsion Growth and the Free-Torsion Decomposition of Mixed Towers.pdf
 c0144fe3b441d68afb4f19c0b318f2f21470560292d351761325e7fe90dc47d2  attachments/Filtered Geometric Compactness E, Final Volume The Completion Cokernel Paradigm and the Reduction of Effective Betti Bounds.pdf
+d1fde34fab49bf9c82be54532fad9fb5bca2cb723e4ead41d818e0442c638587  attachments/text/FG-A.md
+0c090421addd435051dccf8b3d07245a90e31dc221d868ff78ee0aab11684b21  attachments/text/FG-B.md
+2b73383d24a2933ec1bc8d4e6786098e64c50096d6739a72134b70b86eeb4272  attachments/text/FG-B2.md
+d9076b301f998517bc824959d905be2fbe848ef60ddf0c95d18c0b447d704822  attachments/text/FG-B3.md
+d8db88f11fdebae552feb39adc9c7e1020776fd7016c658dcb367380e2a229af  attachments/text/FG-C.md
+83fdadc0a734d53423325bd072f2c8a5794acf5af2afb2309b31e33293ff528a  attachments/text/FG-D.md
+48b69399834c514900db89229a7dfd2c48f1d481a9dd516c5dda62f535a68859  attachments/text/FG-D2.md
+c8ba96e146d66d4dc34b257ef0229c3e0fa532110a8744e87748ebbc9cde88da  attachments/text/FG-E.md
