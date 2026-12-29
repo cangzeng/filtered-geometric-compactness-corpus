@@ -35,7 +35,14 @@ D:Residual-Question-2
 D2:Prob-suff
 E:Debt-D01
 E:Open-Ledger-1
+F:D-1
+F:D-3
+G:G-1
 ```
+
+Text-track anchors into `attachments/text/FG-F.md` or `FG-G.md` carry the same
+volume letter and a verbatim quote prefix that occurs in both the PDF and the text
+track, e.g. `FG-F.md@<commit>:"D-3 (bidegree expansion class and splitting)."`.
 
 A bare `Q1` or `Programme-7.3` is ambiguous across the series and is rejected as an anchor.
 

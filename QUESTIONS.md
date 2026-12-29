@@ -3,7 +3,8 @@
 Source rule: every question below is lifted from the volume's OWN open-problem, debt,
 residual-ledger, or programme registration. The volume's wording is authoritative;
 this file supplies selection and tiering only. Cross-volume locators always carry the
-volume letter (`A:Q1`, `B:Q1`, `B2:Q1`, `B3:Q1`, `C:Q1`, `D:RQ1`, `D2:Q1`, `E:OL1`).
+volume letter (`A:Q1`, `B:Q1`, `B2:Q1`, `B3:Q1`, `C:Q1`, `D:RQ1`, `D2:Q1`, `E:OL1`,
+`F:D-1`, `G:G-1`).
 
 Nothing here is a claim that the surrounding paper is settled. The series states its
 own claim ceilings; those ceilings are preserved.
@@ -199,6 +200,111 @@ own claim ceilings; those ceilings are preserved.
 - Receipt: a decidability decision procedure for the region, or an undecidability classification with the exact completeness level. A hierarchy position strictly between Σ₂ and Π₂ would require a finer scale.
 - Certificate class: Pi.
 - Refutation shape: a tower in the uncovered region that admits a registered decision procedure under the proposed classification, or a reduction the completeness claim cannot absorb.
+
+## Addendum 2026-12-29: volumes F and G
+
+Volumes F and G register eight explicit open items: `F:D-1`, `F:D-2`, `F:D-3`, `F:D-4`
+and `G:G-1`, `G:G-2`, `G:G-3`, `G:G-4`. `F:D-5` is only an interface list to volume G
+and is not entered separately. The dedupe gate maps `F:D-1` to the existing
+non-diagonal complete-classification thread (Q13/Q20) and `F:D-2` to the Π₂-completeness
+residue of Q23; the remaining six are entered below as Q24..Q29, each with a
+volume-level quote anchor. Full reasons are in `docs/QUESTION-TRIAGE-2026-12-29-FG.md`.
+
+### Q24 (F:D-3) Bidegree expansion class and splitting of the Milnor short exact sequence
+- Source: F Appendix D, item D-3; Theorem 8.2.
+- Currently decidable: Theorem 8.2 gives the short exact sequence
+  `0 → lim¹_N lim_M → lim¹_{N×M} → lim_N lim¹_M → 0`.
+- Undecidable: does the extension class always split, and when does it split? If `N` is
+  replaced by a higher-dimensional partially ordered set, Mitchell's `lim²` may be
+  nonzero and the spectral sequence can have higher-order differentials; F does not
+  treat this case.
+- Receipt: a splitting theorem or a non-splitting witness for the bidegree extension
+  class, plus a computed higher-dimensional poset example with nonzero `lim²`.
+- Certificate class: Pi.
+- Refutation shape: a bidegree tower whose extension class does not split under a
+  proposed always-split claim, or a higher-dimensional computation the proposed
+  criterion cannot absorb.
+- Anchor quote: `D-3 (bidegree expansion class and splitting).`
+
+### Q25 (F:D-4) Group type of nonzero lim1 with unbounded free rank
+- Source: F Appendix D, item D-4; Theorem 4.1.
+- Currently decidable: when the free rank is unbounded, Theorem 4.1 still gives the
+  cardinality dichotomy 0 or continuum, but there is no stable-image rank `s`.
+- Undecidable: is there a coordinate model analogous to `G(s)` that describes the
+  torsion part of nonzero `lim¹`? F does not support directly generalizing the
+  bounded-rank canonical form to unbounded rank.
+- Receipt: a coordinate model/classification with proof, or an obstruction showing no
+  `G(s)`-type direct-sum model exists for unbounded free rank.
+- Certificate class: Pi.
+- Refutation shape: an unbounded-free-rank tower whose nonzero `lim¹` torsion part
+  contradicts the proposed coordinate model, or a no-go proof the model cannot avoid.
+- Anchor quote: `D-4 (group type with non-zero lim1 when free rank is unbounded).`
+
+### Q26 (G:G-1) Full-scale homotopy classification of two-dimensional grid Rips complexes
+- Source: G §7.3, Open problem G-1.
+- Currently decidable: `r ∈ [√2,2) ∪ [√8,3)` gives a torus. For `N=8, r=3.05` the Betti
+  number is `(1,0,15,16,0,…)`; for `N=10, r=3.05` it is `(1,2,1,0,…)`.
+- Undecidable: characterize all homotopy types of `VR(P_N², r/N)` for `r ∈ [0,N/2]`
+  and give the segmentation criterion with `(N,r)` as input. Restart: stratify
+  `r ∈ [3,N/2)` by the modulus of `N`, or give a unified non-torus decision formula.
+- Receipt: a proved complete segmentation criterion, or a proved criterion on
+  `r ∈ [3,N/2)` separating torus from non-torus cases, reproduced on the registered
+  readings.
+- Certificate class: Pi.
+- Refutation shape: a proposed segmentation whose predicted homotopy type fails at a
+  registered `(N,r)`, or a non-torus decision formula contradicted by a layer.
+- Anchor quote: `Open problem G-1 (Full-scale homotopy classification).`
+
+### Q27 (G:G-2) High-dimensional non-trivial nesting
+- Source: G §7.3, Open problem G-2; Theorem 5.2.
+- Currently decidable: Theorem 5.2 shows that if both layers have coordinate winding
+  bases, the inclusion matrix must be `I_d`; the existing `W1` window has no such
+  non-trivial pair and `W2` exists only at `d=2`.
+- Undecidable: for `d ≥ 3`, find two layers of equidistant grids `P_N^d ⊂ P_M^d` with
+  the same threshold `t`, both `VR` complexes homotopy equivalent to `T^d`, and `M>N`.
+- Receipt: an explicit pair with `d≥3, M>N` and common `t`, or a no-go theorem under
+  explicitly stated hypotheses. Restart: find a second exact window at `d≥3` or a
+  homotopy criterion outside the window.
+- Certificate class: Pi.
+- Refutation shape: a proposed pair whose `VR` layers fail `T^d` homotopy type or
+  whose maps are not inclusions, or a no-go whose hypotheses a registered pair meets.
+- Anchor quote: `Open problem G-2 (high-dimensional non-trivial nesting).`
+
+### Q28 (G:G-3) O-minimal efficient reverse direction
+- Source: G §7.3, Open problem G-3; Theorem 6.2.
+- Currently decidable: the forward direction is proved (Theorem 6.2: consistent cell
+  number ⇒ consistent Betti bound).
+- Undecidable: on any o-minimal structure, does "every definable family of fibres has a
+  uniformly computable Betti bound" imply "all definable sets have effectively
+  controllable cell-decomposition complexity"? The reverse direction involves Wilkie
+  validation for general polynomially bounded non-semialgebraic structures and real
+  exponential structures and is not proved.
+- Receipt: a proof of the reverse implication for a named o-minimal structure, or a
+  counterexample with consistent Betti bounds but no effective upper bound on cell
+  complexity. Restart: an effective cell-decomposition algorithm for real exponential
+  or certain polynomially bounded structures.
+- Certificate class: Pi.
+- Refutation shape: a proposed reverse proof with an unproved cell-complexity step, or
+  a counterexample whose Betti bounds are not uniform.
+- Correspondence: related to Q21 (E:Open-Ledger-2) but targets the reverse implication,
+  not the forward effective-bound construction.
+- Anchor quote: `Open problem G-3 (o-minimal efficient reverse direction).`
+
+### Q29 (G:G-4) Optimal constants and semi-Pfaffian exponents
+- Source: G §7.3, Open problem G-4; Theorems 6.1 and 6.3.
+- Currently decidable: `M_d` in Theorem 6.1 is a double-exponential rough bound, and
+  Theorem 6.3 gives sharpness of the exponential power `d`.
+- Undecidable: the exponential constant of the Milnor–Thom type upper bound with
+  respect to dimension, whether the single-exponential bound for semi-Pfaffian families
+  is tight, and the optimal constant of the `(O(sd))^k` type bound when `s` and `d`
+  vary together.
+- Receipt: explicit upper and lower bounds of the same order as the known lower bound
+  with the constants locked. Restart: match the known lower-bound order and lock the
+  constants.
+- Certificate class: Pi.
+- Refutation shape: a proposed bound whose constant/exponent is violated by a
+  registered hyperplane arrangement or semi-Pfaffian family.
+- Anchor quote: `Open problem G-4 (Optimal constants and semi-Pfaffian exponents).`
 
 ## Registering these
 

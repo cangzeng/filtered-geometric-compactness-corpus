@@ -1,4 +1,4 @@
-# AGENT-FACING.md — the same twenty-three questions in receipt grammar
+# AGENT-FACING.md — the same twenty-nine questions in receipt grammar
 
 Audience: external actors (auditors, census workers, exact-arithmetic and formal-assistant
 machines). Rules: numbers first, adjectives never; every cell ends with a failure branch
@@ -343,3 +343,95 @@ VERIFIER: run the classification on the registered alternating-rank example.
 FAILURE BRANCH PAYS: a region tower admitting a decision procedure under the proposed
 classification, or a reduction the completeness claim cannot absorb, refutes the cell.
 WEIGHT: Pi (10). ETA: long suspension.
+
+================================================================
+FC-24 (TIER-2, criterion) Bidegree expansion class and splitting — F:D-3
+================================================================
+CLAIM: Theorem 8.2 gives `0 → lim¹_N lim_M → lim¹_{N×M} → lim_N lim¹_M → 0`;
+splitting, and higher-dimensional index posets with `lim² ≠ 0`, are open.
+INPUT: F Appendix D D-3; the bidegree Milnor short exact sequence; higher-dimensional
+partially ordered index sets.
+OPERATION: prove that the extension class always splits or give an explicit condition,
+or exhibit a non-splitting class; compute a higher-dimensional poset with higher-order
+differentials.
+OUTPUT: splitting theorem or non-splitting class; higher-dimensional differential table.
+VERIFIER: recompute the extension class and spectral-sequence differentials on the
+registered bidegree ladder.
+FAILURE BRANCH PAYS: a bidegree tower whose extension class does not split under an
+always-split claim, or a higher-dimensional poset the proposed criterion cannot absorb.
+WEIGHT: Pi (10). ETA: research-grade.
+
+================================================================
+FC-25 (TIER-2, classification) Group type of nonzero lim1 for unbounded free rank — F:D-4
+================================================================
+CLAIM: with unbounded free rank, cardinality bisection survives but the stable-image
+rank `s` and bounded-rank canonical form do not; the torsion group type is open.
+INPUT: F Appendix D D-4; Theorem 4.1; towers with unbounded free rank.
+OPERATION: construct a coordinate model analogous to `G(s)` for the torsion part of
+nonzero `lim¹`, or prove an obstruction to such a model.
+OUTPUT: coordinate model with proof, or no-go obstruction.
+VERIFIER: compare the proposed model against the torsion part on registered
+unbounded-rank towers.
+FAILURE BRANCH PAYS: a tower whose nonzero `lim¹` torsion part contradicts the model,
+or a no-go proof the model cannot avoid.
+WEIGHT: Pi (10). ETA: research-grade.
+
+================================================================
+FC-26 (TIER-2, classification) Full-scale homotopy classification of 2D grid Rips complexes — G:G-1
+================================================================
+CLAIM: `r ∈ [√2,2) ∪ [√8,3)` is a torus; the full homotopy classification for
+`r ∈ [0,N/2]` is open.
+INPUT: G §7.3 Open problem G-1; `P_N²` grid; readings at `N=8,10, r=3.05`.
+OPERATION: characterize all homotopy types of `VR(P_N²,r/N)` and give a segmentation
+criterion in `(N,r)`.
+OUTPUT: complete segmentation criterion, or a proved criterion on `r ∈ [3,N/2)`.
+VERIFIER: replay the registered Betti readings and the proposed segmentation on finite
+grids.
+FAILURE BRANCH PAYS: a predicted homotopy type that fails at a registered `(N,r)`, or
+a non-torus formula contradicted by a layer.
+WEIGHT: Pi (10). ETA: research-grade.
+
+================================================================
+FC-27 (TIER-2, realization) High-dimensional non-trivial nesting — G:G-2
+================================================================
+CLAIM: in dimensions `d≥3`, no non-trivial common-threshold nested pair is known;
+`W1` has none and `W2` exists only at `d=2`.
+INPUT: G §7.3 Open problem G-2; equidistant grids `P_N^d ⊂ P_M^d`, common threshold `t`.
+OPERATION: find a pair with both `VR` complexes homotopy equivalent to `T^d` and `M>N`,
+or prove a no-go theorem.
+OUTPUT: explicit pair with common threshold, or no-go proof.
+VERIFIER: check `T^d` homotopy type and inclusion on the registered pair and threshold.
+FAILURE BRANCH PAYS: a pair whose layers fail `T^d` or whose maps are not inclusions,
+or a no-go whose hypotheses a registered pair meets.
+WEIGHT: Pi (10). ETA: research-grade.
+
+================================================================
+FC-28 (TIER-2, implication) O-minimal efficient reverse direction — G:G-3
+================================================================
+CLAIM: Theorem 6.2 proves consistent cell number ⇒ consistent Betti bound; the reverse
+implication on o-minimal structures is open.
+INPUT: G §7.3 Open problem G-3; o-minimal structures; Wilkie validation for polynomially
+bounded non-semialgebraic and real exponential structures.
+OPERATION: prove uniform computable Betti bounds ⇒ effective cell-decomposition
+complexity for a named structure, or construct a counterexample.
+OUTPUT: reverse-implication proof or counterexample.
+VERIFIER: check the claimed cell-decomposition bound against the Betti-bound hypothesis.
+FAILURE BRANCH PAYS: a proof with an unproved cell-complexity step, or a counterexample
+whose Betti bounds are not uniform.
+WEIGHT: Pi (10). ETA: research-grade.
+Correspondence: related to FC-21 (E:Open-Ledger-2) but tests the reverse implication.
+
+================================================================
+FC-29 (TIER-2, bound) Optimal constants and semi-Pfaffian exponents — G:G-4
+================================================================
+CLAIM: Theorem 6.1 gives a double-exponential rough bound and Theorem 6.3 only the
+sharpness of the exponential power `d`; optimal constants and semi-Pfaffian exponents
+are open.
+INPUT: G §7.3 Open problem G-4; Theorem 6.1 `M_d`; Theorem 6.3; semi-Pfaffian families.
+OPERATION: give explicit upper and lower bounds of the same order as the known lower
+bound and lock the constants for the named Betti bounds.
+OUTPUT: matching-order bounds with locked constants.
+VERIFIER: evaluate the proposed bound on the registered hyperplane arrangement and
+semi-Pfaffian family.
+FAILURE BRANCH PAYS: a proposed bound violated by a registered arrangement or family.
+WEIGHT: Pi (10). ETA: research-grade.

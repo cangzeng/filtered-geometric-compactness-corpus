@@ -1,8 +1,8 @@
 {
   "schema": "public-anchor/doi/1",
   "series": "Filtered Geometric Compactness",
-  "verified_on": "2026-12-11",
-  "verification_note": "Eight English typeset PDFs are vendored under attachments/. Each local PDF matches its Zenodo published attachment by byte size and md5; attachment sha256 is recorded here and in MANIFEST.txt.",
+  "verified_on": "2026-12-29",
+  "verification_note": "Ten English typeset PDFs are vendored under attachments/. Each local PDF matches its Zenodo published attachment by byte size and md5; attachment sha256 is recorded here and in MANIFEST.txt.",
   "volumes": {
     "A": {
       "record": 24615681,
@@ -67,6 +67,22 @@
       "title": "Filtered Geometric Compactness E, Final Volume: The Completion Cokernel Paradigm and the Reduction of Effective Betti Bounds",
       "attachment_sha256": "c0144fe3b441d68afb4f19c0b318f2f21470560292d351761325e7fe90dc47d2",
       "attachment_file": "attachments/Filtered Geometric Compactness E, Final Volume The Completion Cokernel Paradigm and the Reduction of Effective Betti Bounds.pdf"
+    },
+    "F": {
+      "record": 25735802,
+      "doi": "10.5281/zenodo.25735802",
+      "published": "2026-12-29",
+      "title": "Filtered Geometric Compactness F; Stable Image Criteria for Derived Limits of Mixed Towers, Rank-Drop Towers and Bidegree Decomposition",
+      "attachment_sha256": "61e56b60fb47429133fe08f267a376d8844421465f8cb550512bb8dd0e271d0c",
+      "attachment_file": "attachments/Filtered Geometric Compactness F; Stable Image Criteria for Derived Limits of Mixed Towers, Rank-Drop Towers and Bidegree Decomposition.pdf"
+    },
+    "G": {
+      "record": 25735946,
+      "doi": "10.5281/zenodo.25735946",
+      "published": "2026-12-29",
+      "title": "Filtered Geometric Compactness G; Two-Dimensional Windows of Geometric Approximation Towers, Inclusion Matrix Determinants and Effective Betti Bounds",
+      "attachment_sha256": "3743d7a3b16c88296fb38cc3e4d60855bdb6faea0c3b1c7d71dd356123595b9f",
+      "attachment_file": "attachments/Filtered Geometric Compactness G; Two-Dimensional Windows of Geometric Approximation Towers, Inclusion Matrix Determinants and Effective Betti Bounds.pdf"
     }
   },
   "draft_hash_mirror": {
